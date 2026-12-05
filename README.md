@@ -107,8 +107,8 @@ Note: the `.pkl` files were created with **scikit-learn 1.7.2**. Use the same ve
 
 | Model               | Accuracy        |
 |---------------------|-----------------|
-| Logistic Regression | _add your number_ |
-| Decision Tree       | _add your number_ |
+| Logistic Regression |  97.70%         |
+| Decision Tree       |  93.77%         |
 
 Copy these numbers from the evaluation cell of the notebook. Add the confusion matrix image if you like.
 
