@@ -141,5 +141,4 @@ Treat the output as a "looks like" signal, not a final verdict.
 
 ## Author
 
-Your Name  
-GitHub: https://github.com/YOUR-USERNAME
+medha swaraj
