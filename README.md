@@ -71,8 +71,8 @@ fake_detect/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
-cd YOUR-REPO
+git clone https://github.com/swaraj608/fake_detect.git
+cd fake_detect
 ```
 
 ### 2. Install the libraries
